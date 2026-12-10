@@ -1,0 +1,19 @@
+li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    color: #f79814;
+}
+
+.cabecalho{
+    display: flex;
+    background-color: var(--cor-fundo-branca);
+    justify-content: space-between;
+    padding: 12px;
+}
+
+.lista-navegacao{
+    display: flex;
+    gap: 12px;
+}

@@ -1,22 +1,23 @@
+/* @import serve para importar desde arquivos locais até recursos da internet, como fontes, imagens, musicas/audios e vídeos, quando usado com o url("url.com") você faz a importação direta do caminha passado. */
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url("style/header.css");
+@import url("style/hero.css");
+
+:root{
+    --cor-fundo-branca: #ebecee;
+    --fonte-montserrat: "Montserrat", sans-serif;
+
+    --cor-fundo-azul: #003258;
+    --fonte-josefin: "Josefin Sans", sans-serif;
+}
+
 *{
-    margin: 0;
     padding: 0;
+    margin: 0;
+    border: 0;
 }
-body{
-    background-color: #000000;
-    color: #30b500;
-}
-code{
-    font-weight: bold;
-    font-size: 18px;
-    margin: 8px;
-}
-li{
-    font-size: 14px;
-    margin: 6px 20px;
-    padding: 10px;
-}
-h3{
-    padding: 8px;
-    margin: 8px 0 2px 1px;
+
+.corpo-semantico{
+    background: var(--cor-fundo-azul);
+    font-family: var(--fonte-josefin);
 }
