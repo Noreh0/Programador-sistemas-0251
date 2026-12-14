@@ -1,0 +1,24 @@
+.rodape{
+    background-color: var(--cor-fundo-branca);
+    color: var(cor-fundo-laranja);
+    display: flex;
+    flex-direction: column;
+    padding: 2rem 4rem;
+    gap: 2rem;
+}
+
+.links-rodape{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.lista-links-rodape{
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.senac-rodape{
+    font-weight: 600;
+}

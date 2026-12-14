@@ -3,7 +3,7 @@ li{
 }
 a{
     text-decoration: none;
-    color: #f79814;
+    color: var(--cor-fundo-laranja);
 }
 
 .cabecalho{

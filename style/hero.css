@@ -48,11 +48,25 @@
     border-radius: 22px;
     padding: 8px;
     cursor: crosshair;
+    transition: 600ms;
+}
+.contato-hero:hover{
+    background-color: var(--texto-azul-destaque);
+    color: #000000;
+    transform: translateX(20px);
+    transition: 2s;
+}
+.contato-hero:active{
+    color: #f79814;
 }
 
 .imagem-hero{
     display: flex;
     justify-content: center;
+    transition: 3s;
+}
+.imagem-hero:hover{
+    transform: translateY(12px);
 }
 
 .foto-hero{

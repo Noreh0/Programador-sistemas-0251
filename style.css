@@ -2,6 +2,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 @import url("style/header.css");
 @import url("style/hero.css");
+@import url("style/apresentacao.css");
+@import url("style/footer.css");
 
 :root{
     --cor-fundo-branca: #ebecee;
@@ -9,6 +11,8 @@
 
     --cor-fundo-azul: #003258;
     --fonte-josefin: "Josefin Sans", sans-serif;
+
+    --cor-fundo-laranja: #f79814;
 }
 
 *{
